@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<QLKH>
+	<KhachHang>
+		<MaKH>001</MaKH>
+		<TenKH>Nam</TenKH>
+		<SDT>0983172737</SDT>
+		<DSSanPham>
+			<SanPham loai="1">
+				<MaSP>CSD001</MaSP>
+				<TenSP>Kem duong da</TenSP>
+				<TrongLuong>500</TrongLuong>
+				<GiaBan>250000</GiaBan>
+				<XuatXu>Nhat Ban</XuatXu>
+				<NgaySanXuat>15/05/2023</NgaySanXuat>
+			</SanPham>
+			<SanPham loai="2">
+				<MaSP>TD002</MaSP>
+				<TenSP>Kem nen</TenSP>
+				<TrongLuong>700</TrongLuong>
+				<GiaBan>150000</GiaBan>
+				<XuatXu>Han Quoc</XuatXu>
+				<NgaySanXuat>20/04/2025</NgaySanXuat>
+			</SanPham>
+			<SanPham loai="3">
+				<MaSP>CN003</MaSP>
+				<TenSP>Kem chong nang</TenSP>
+				<TrongLuong>300</TrongLuong>
+				<GiaBan>200000</GiaBan>
+				<XuatXu>Viet Nam</XuatXu>
+				<NgaySanXuat>18/01/2024</NgaySanXuat>
+			</SanPham>
+		</DSSanPham>
+	</KhachHang>
+	<KhachHang>
+		<MaKH>002</MaKH>
+		<TenKH>Nhi</TenKH>
+		<SDT>0922011355</SDT>
+		<DSSanPham>
+			<SanPham loai="1">
+				<MaSP>CSD002</MaSP>
+				<TenSP>Kem duong am</TenSP>
+				<TrongLuong>350</TrongLuong>
+				<GiaBan>350000</GiaBan>
+				<XuatXu>Dai Loan</XuatXu>
+				<NgaySanXuat>15/05/2023</NgaySanXuat>
+			</SanPham>
+			<SanPham loai="2">
+				<MaSP>TD001</MaSP>
+				<TenSP>Phan phu</TenSP>
+				<TrongLuong>400</TrongLuong>
+				<GiaBan>150000</GiaBan>
+				<XuatXu>Han Quoc</XuatXu>
+				<NgaySanXuat>20/04/2025</NgaySanXuat>
+			</SanPham>
+			<SanPham loai="3">
+				<MaSP>CN003</MaSP>
+				<TenSP>Kem chong nang</TenSP>
+				<TrongLuong>300</TrongLuong>
+				<GiaBan>200000</GiaBan>
+				<XuatXu>Viet Nam</XuatXu>
+				<NgaySanXuat>18/01/2024</NgaySanXuat>
+			</SanPham>
+		</DSSanPham>
+	</KhachHang>
+	<KhachHang>
+		<MaKH>003</MaKH>
+		<TenKH>Thy</TenKH>
+		<SDT>0904192950</SDT>
+		<DSSanPham>
+			<SanPham loai="1">
+				<MaSP>CSD003</MaSP>
+				<TenSP>Kem tri tham</TenSP>
+				<TrongLuong>600</TrongLuong>
+				<GiaBan>450000</GiaBan>
+				<XuatXu>Ha Lan</XuatXu>
+				<NgaySanXuat>15/01/2025</NgaySanXuat>
+			</SanPham>
+			<SanPham loai="2">
+				<MaSP>TD003</MaSP>
+				<TenSP>Son moi</TenSP>
+				<TrongLuong>300</TrongLuong>
+				<GiaBan>170000</GiaBan>
+				<XuatXu>Thai Lan</XuatXu>
+				<NgaySanXuat>20/02/2023</NgaySanXuat>
+			</SanPham>
+			<SanPham loai="3">
+				<MaSP>CN003</MaSP>
+				<TenSP>Kem chong nang</TenSP>
+				<TrongLuong>300</TrongLuong>
+				<GiaBan>200000</GiaBan>
+				<XuatXu>Viet Nam</XuatXu>
+				<NgaySanXuat>18/01/2024</NgaySanXuat>
+			</SanPham>
+		</DSSanPham>
+	</KhachHang>
+</QLKH>
